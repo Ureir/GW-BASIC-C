@@ -1,9 +1,16 @@
+/***
+ * @file BINTRP.H
+ */
+/*
 ;
 ;               Include file for BINTRP.ASM
 ;
 
 INCLUDE OEM.H                   ; General definitions
+*/
+#include "OEM.H"
 
+/*
 MOVRI   MACRO   B,C,D,E
         DB      271O            ; "LXI  B"
         DB      C
@@ -11,7 +18,8 @@ MOVRI   MACRO   B,C,D,E
         DB      272O            ; "LXI  D"
         DB      E
         DB      D
-ENDM 
+ENDM
+
 
 ;
 ; Reserve word table generating Macros
@@ -32,7 +40,7 @@ Q       MACRO   RESWRD
    IF   $F
         $Q="&XX&"
         DB      "&XX&"
-   ENDIF        
+   ENDIF
    IFE  $F-1
         .XLIST
    ENDIF
@@ -54,7 +62,7 @@ QF      MACRO   RESWRD
    IF   $F
         $Q="&XX&"
         DB      "&XX&"
-   ENDIF        
+   ENDIF
    IFE  $F-1
         .XLIST
    ENDIF
@@ -78,7 +86,7 @@ ENDM
 ; Dispatch table generating Macros.  We have to play games with the
 ; external declarations as ASM86 won't allow something to be declared
 ; external during pass 2.  Instead we build a chain of dummy macros
-; that could generate the declaration for all potentially external 
+; that could generate the declaration for all potentially external
 ; reserve word dispatch addresses.
 ;
 
@@ -149,4 +157,4 @@ R2      MACRO   RESWRD,RESDSP
 ENDM
 ;
 PAGE
-
+*/

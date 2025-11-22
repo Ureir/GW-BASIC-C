@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="GW-BASIC" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/GW-BASIC" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/GW-BASIC" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+		</Compiler>
+		<Unit filename=".gitignore" />
+		<Unit filename="ADVGRP.ASM" />
+		<Unit filename="BIBOOT.ASM" />
+		<Unit filename="BIMISC.ASM" />
+		<Unit filename="BINTRP.H" />
+		<Unit filename="BIPRTU.ASM" />
+		<Unit filename="BIPTRG.ASM" />
+		<Unit filename="BISTRS.ASM" />
+		<Unit filename="CALL86.ASM" />
+		<Unit filename="CODE_OF_CONDUCT.md" />
+		<Unit filename="CONTRIBUTING.md" />
+		<Unit filename="DSKCOM.ASM" />
+		<Unit filename="FIVEO.ASM" />
+		<Unit filename="GENGRP.ASM" />
+		<Unit filename="GIO86.C">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="GIO86U.H" />
+		<Unit filename="GIOCAS.ASM" />
+		<Unit filename="GIOCOM.ASM" />
+		<Unit filename="GIOCON.ASM" />
+		<Unit filename="GIODSK.ASM" />
+		<Unit filename="GIOKYB.ASM" />
+		<Unit filename="GIOLPT.ASM" />
+		<Unit filename="GIOSCN.ASM" />
+		<Unit filename="GIOTBL.ASM" />
+		<Unit filename="GW-BASIC.csproj" />
+		<Unit filename="GW-BASIC.sln" />
+		<Unit filename="GWDATA.ASM" />
+		<Unit filename="GWEVAL.ASM" />
+		<Unit filename="GWINIT.ASM" />
+		<Unit filename="GWLIST.ASM" />
+		<Unit filename="GWMAIN.C">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="GWRAM.ASM" />
+		<Unit filename="GWSTS.ASM" />
+		<Unit filename="IBMRES.ASM" />
+		<Unit filename="IBMRES.H" />
+		<Unit filename="ITSA86.ASM" />
+		<Unit filename="KANJ86.ASM" />
+		<Unit filename="LICENSE" />
+		<Unit filename="MACLNG.ASM" />
+		<Unit filename="MATH1.C">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="MATH2.C">
+			<Option compilerVar="CPP" />
+		</Unit>
+		<Unit filename="MSDOSU.H" />
+		<Unit filename="NEXT86.ASM" />
+		<Unit filename="OEM.H" />
+		<Unit filename="README.md" />
+		<Unit filename="SCNDRV.ASM" />
+		<Unit filename="SCNEDT.ASM" />
+		<Unit filename="SECURITY.md" />
+		<Unit filename="main.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
